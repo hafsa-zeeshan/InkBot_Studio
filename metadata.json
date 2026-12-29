@@ -1,0 +1,6 @@
+{
+  "name": "InkBot",
+  "description": "Premium AI Copywriting Assistant with creamy luxury aesthetic, elegant typography, and instant copy generation, rewriting, tone elevation, and export tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
